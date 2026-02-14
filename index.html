@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alo Gafas - Premium Eyewear</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-content">
+            <a href="#" class="logo-link">
+                <img src="images/logo.svg" alt="Alo Gafas Logo" class="logo">
+            </a>
+            <div class="nav-links">
+                <a href="#hero" class="nav-link">Inicio</a>
+                <a href="#featured" class="nav-link">Destacados</a>
+                <a href="catalog.html" class="nav-link">Catálogo</a>
+                <a href="#contact" class="nav-link">Contacto</a>
+            </div>
+            <button class="cart-icon-btn" id="cartBtn" aria-label="Ver carrito">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                        d="M9 22C9.55228 22 10 21.5523 10 21C10 20.4477 9.55228 20 9 20C8.44772 20 8 20.4477 8 21C8 21.5523 8.44772 22 9 22Z"
+                        fill="#18181B" stroke="#18181B" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" />
+                    <path
+                        d="M20 22C20.5523 22 21 21.5523 21 21C21 20.4477 20.5523 20 20 20C19.4477 20 19 20.4477 19 21C19 21.5523 19.4477 22 20 22Z"
+                        fill="#18181B" stroke="#18181B" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" />
+                    <path
+                        d="M1 1H5L7.68 14.39C7.77144 14.8504 8.02191 15.264 8.38755 15.5583C8.75318 15.8526 9.2107 16.009 9.68 16H19.4C19.8693 16.009 20.3268 15.8526 20.6925 15.5583C21.0581 15.264 21.3086 14.8504 21.4 14.39L23 6H6"
+                        stroke="#18181B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+                <span class="cart-badge" id="cartCount">0</span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="hero" class="hero">
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <h1>Tu estilo, tu visión,<br>tu elección.</h1>
+                <p>Explora nuestra colección exclusiva de armazones y lentes. Elige tus favoritos y contáctanos
+                    directamente para una atención personalizada.</p>
+                <div class="hero-buttons">
+                    <a href="catalog.html" class="btn btn-primary">Ver Catálogo Completo</a>
+                    <a href="#contact" class="btn btn-outline">Contáctanos</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <img src="images/hero_visual.svg" alt="Lentes Premium" class="hero-image">
+            </div>
+        </div>
+    </header>
+
+    <!-- Featured Products Slider -->
+    <section id="featured" class="section" style="background: var(--bg-secondary);">
+        <div class="container">
+            <div class="section-title">
+                <h2>Productos Destacados</h2>
+                <p>Los modelos más elegidos de la temporada</p>
+            </div>
+
+            <div class="slider-wrapper">
+                <button class="slider-btn prev" id="sliderPrev">❮</button>
+                <div class="product-slider" id="featuredSlider">
+                    <!-- JS will populate this -->
+                </div>
+                <button class="slider-btn next" id="sliderNext">❯</button>
+            </div>
+
+            <div class="text-center" style="margin-top: 48px; text-align: center;">
+                <a href="catalog.html" class="btn btn-outline">Explorar Todo el Catálogo &rarr;</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <img src="images/logo.svg" alt="Alo Gafas"
+                        style="height: 40px; margin-bottom: 20px; filter: brightness(0) invert(1);">
+                    <p>Tu óptica de confianza con un servicio personalizado y atención de primera clase.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Enlaces</h4>
+                    <ul>
+                        <li><a href="#hero">Inicio</a></li>
+                        <li><a href="catalog.html">Catálogo</a></li>
+                        <li><a href="#featured">Destacados</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contacto</h4>
+                    <ul>
+                        <li>WhatsApp: +54 9 11 1234 5678</li>
+                        <li>Email: contacto@alogafas.com</li>
+                        <li>Ubicación: Buenos Aires, Argentina</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright text-center"
+                style="text-align: center; color: var(--text-tertiary); font-size: 0.875rem;">
+                &copy; 2024 Alo Gafas. Todos los derechos reservados.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Modal -->
+    <div class="overlay" id="overlay"></div>
+    <div class="cart-modal" id="cartModal">
+        <div class="cart-header">
+            <h3>Tu Selección</h3>
+            <button class="btn-outline" id="closeCart" style="border:none; padding: 4px;">✕</button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <!-- JS Cart Items -->
+            <p style="text-align: center; color: var(--text-secondary); margin-top: 20px;">Tu carrito está vacío.</p>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total Estimado:</span>
+                <span id="cartTotal">$0</span>
+            </div>
+            <button class="btn btn-primary" id="sendWhatsapp" style="width: 100%;">
+                Enviar Pedido por WhatsApp
+            </button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
