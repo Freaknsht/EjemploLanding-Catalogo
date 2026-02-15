@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+
+<html lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Alo Gafas - Aura Black</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#92ec13",
+                        "background-light": "#f7f8f6",
+                        "background-dark": "#1a2210",
+                        "dark-text": "#1a2210",
+                        "light-text": "#f7f8f6",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        /* Custom scrollbar for gallery thumbnails if needed */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-dark-text dark:text-light-text font-display antialiased transition-colors duration-300">
+<!-- Navigation -->
+<header class="sticky top-0 z-50 w-full bg-background-light/90 dark:bg-background-dark/90 backdrop-blur-md border-b border-gray-200 dark:border-gray-800">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex justify-between items-center h-16">
+<!-- Logo -->
+<div class="flex-shrink-0 flex items-center">
+<a class="text-2xl font-bold tracking-tight uppercase" href="#">Alo Gafas</a>
+</div>
+<!-- Desktop Nav -->
+<nav class="hidden md:flex space-x-8">
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Colección</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Gafas de Sol</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Ópticas</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Historia</a>
+</nav>
+<!-- Icons -->
+<div class="flex items-center space-x-4">
+<button class="p-2 hover:bg-gray-100 dark:hover:bg-gray-800 rounded-full transition-colors">
+<span class="material-icons text-xl">search</span>
+</button>
+<button class="p-2 hover:bg-gray-100 dark:hover:bg-gray-800 rounded-full transition-colors">
+<span class="material-icons text-xl">shopping_bag</span>
+</button>
+<button class="md:hidden p-2 hover:bg-gray-100 dark:hover:bg-gray-800 rounded-full transition-colors">
+<span class="material-icons text-xl">menu</span>
+</button>
+</div>
+</div>
+</div>
+</header>
+<!-- Main Content -->
+<main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 lg:py-12">
+<!-- Breadcrumbs -->
+<nav aria-label="Breadcrumb" class="flex mb-8 text-xs sm:text-sm text-gray-500 dark:text-gray-400">
+<ol class="inline-flex items-center space-x-1 md:space-x-3">
+<li class="inline-flex items-center">
+<a class="hover:text-primary transition-colors" href="#">Catálogo</a>
+</li>
+<li>
+<div class="flex items-center">
+<span class="material-icons text-sm mx-1">chevron_right</span>
+<a class="hover:text-primary transition-colors" href="#">Sol</a>
+</div>
+</li>
+<li aria-current="page">
+<div class="flex items-center">
+<span class="material-icons text-sm mx-1">chevron_right</span>
+<span class="text-dark-text dark:text-light-text font-medium">Aura Black</span>
+</div>
+</li>
+</ol>
+</nav>
+<div class="lg:grid lg:grid-cols-12 lg:gap-x-12 lg:items-start">
+<!-- Gallery Section (Left) -->
+<div class="lg:col-span-7 flex flex-col-reverse lg:flex-row gap-4 mb-10 lg:mb-0">
+<!-- Thumbnails (Vertical on desktop, horizontal on mobile) -->
+<div class="flex lg:flex-col gap-4 overflow-x-auto lg:overflow-visible no-scrollbar w-full lg:w-24 flex-shrink-0">
+<button class="relative w-20 h-20 lg:w-24 lg:h-24 flex-shrink-0 rounded-lg overflow-hidden border-2 border-primary ring-2 ring-primary ring-offset-2 ring-offset-background-light dark:ring-offset-background-dark">
+<img alt="Front view of black sunglasses" class="w-full h-full object-cover" data-alt="Close up front view of modern black sunglasses" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBWsESG58VZj5vseQDYwhQwTUnrivlZZOFqX2VllSx-YGZgCOwpVY8CFht6Byd35ZonNlT1Y9yn1cDqtX1fGFwswdSlaBI290Ye6aTtvQrIUzio4cNujuxXOimldXhf2WcJzcItWAw02OR4dmPUsTSZcAxxAMOFQj8DJqzocM3kPMxP1Nl5BYmzuQzk0Lshqrl2UvZJWFoO7Iw0StYlfWAZNvjrzvNYmc24mGz6ErNZdyqpgCzqECUH3U_1cB9OYCyiG6hngrL6QSo"/>
+</button>
+<button class="relative w-20 h-20 lg:w-24 lg:h-24 flex-shrink-0 rounded-lg overflow-hidden border border-gray-200 dark:border-gray-700 opacity-70 hover:opacity-100 hover:border-primary transition-all">
+<img alt="Side profile view of sunglasses" class="w-full h-full object-cover" data-alt="Side profile view of elegant sunglasses frame" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCjIWIZLBWGSnWNX836mlEhrkBljFL8WtredOn7p-UtzXyQ9kfPQlHAqwvM26qvuIf1H9RBLutmQaJWgUYBzFPPTSRpxNTWIjDrAY5Sg4JqDR843BDfRHAnmUuCq8ZvEj4lnbhuAX3eHn-KUQqJZLWUuELsiLkaiTH53Tlw8zKKKdyA2ZfNyOzguVtUy67NfWacmZmgkJ__J3fsIDgYdl-gFjqg3V7OXj4vGUGIooQKRlay9SZPnqznvrF8iHD91FHOvxMSM8IKhLc"/>
+</button>
+<button class="relative w-20 h-20 lg:w-24 lg:h-24 flex-shrink-0 rounded-lg overflow-hidden border border-gray-200 dark:border-gray-700 opacity-70 hover:opacity-100 hover:border-primary transition-all">
+<img alt="Lifestyle model wearing sunglasses" class="w-full h-full object-cover" data-alt="Lifestyle shot of a model wearing the sunglasses outdoors" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB2sjU1VCy-lyGcN3dU6MWbRVrNsZnc3lzVdzndVhtbqkOVBEVP81lMbMtNLGcnb1yUDBO4fmllcTI-Kta03qMAtAyswKs0BVmKU2W8cRiKLOPtA4q7V8JJ3FfJBWDJaWBW4SczW0NN5hVa_a5C5xgYuJdnrkOgW-6ogklsyyAsmruAmxkpwgCnQXElkpZ1qBE0XOvf1RleAdULN-B44KdoBvyGOlJxa94qVjz1w9pPQuEsU6FpoPqApPyFKEDfVgLKTYTLq-CXx8Q"/>
+</button>
+<button class="relative w-20 h-20 lg:w-24 lg:h-24 flex-shrink-0 rounded-lg overflow-hidden border border-gray-200 dark:border-gray-700 opacity-70 hover:opacity-100 hover:border-primary transition-all">
+<img alt="Detailed hinge shot" class="w-full h-full object-cover" data-alt="Macro shot of the sunglasses metal hinge detail" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCHE9quUzlLs1KcjYP0drIMNXR9Aj5FesYCO8jo7Uf7t4hm6cblYagKFjszPKt8FAAD8BbVdHw8kTJSBUVsqGXqyUs6nhH-WXeq25R6MCGkYYdsNdK0RECjcTtPqVUjzBxQVTkejnrvL55q6SW82R7w4FnKUFPyBjBifjgpYFAb88Yp2oBuzNdkcY3QfZtj9PXAxR9C1i5aS2_0vDJBI91_sLJMlTW2jpqtWRItxCBdQx6T6y-l85ukidKOPcvywY-RJX-C64Dplyw"/>
+</button>
+</div>
+<!-- Main Image -->
+<div class="relative w-full rounded-xl overflow-hidden bg-gray-100 dark:bg-gray-800 aspect-[4/5] lg:aspect-auto lg:h-[600px] group">
+<img alt="Aura Black sunglasses main view" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700" data-alt="High resolution main studio shot of black sunglasses" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBiS-QUnmQHt6EhBIGtMEp5caKpoYlCGWyey_4oOGRp8X1BOI0VijabkMV04yCERsOKzld-SwOh8t5ORdMliN8hG3CmP4pWNFZUBuw-tb8p9QeqCZIRWw_SiZ-yVe83nRUGZSUjog2_7yKrjLO5YgQbMG3RdBw0hwKKloxrVeLzQebhE9pYMOmwtyWh881aflQOVPnuC_8298-QJCLvba3ho0J-8Vxn7SPd73S7bsUwdpoxQTe3TGIsy1M8CosU1ASbPeZQFgQyWig"/>
+<div class="absolute top-4 left-4">
+<span class="bg-primary text-black text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wide">Nuevo</span>
+</div>
+</div>
+</div>
+<!-- Product Info (Right) -->
+<div class="lg:col-span-5 lg:sticky lg:top-24">
+<div class="mb-6">
+<h2 class="text-sm font-semibold text-gray-500 dark:text-gray-400 uppercase tracking-wider mb-2">Gafas de Sol Premium</h2>
+<h1 class="text-4xl sm:text-5xl font-extrabold text-dark-text dark:text-light-text mb-4">Aura Black</h1>
+<div class="flex items-end gap-4 mb-6 border-b border-gray-200 dark:border-gray-800 pb-6">
+<p class="text-2xl font-medium">120,00 €</p>
+<div class="flex items-center gap-1 mb-1">
+<span class="material-icons text-primary text-lg">star</span>
+<span class="material-icons text-primary text-lg">star</span>
+<span class="material-icons text-primary text-lg">star</span>
+<span class="material-icons text-primary text-lg">star</span>
+<span class="material-icons text-primary text-lg">star_half</span>
+<span class="text-xs text-gray-500 dark:text-gray-400 ml-1">(42 reseñas)</span>
+</div>
+</div>
+</div>
+<!-- Description -->
+<div class="prose prose-sm dark:prose-invert text-gray-600 dark:text-gray-300 mb-8">
+<p>
+                        Diseñadas para los visionarios modernos. El modelo Aura Black combina una geometría audaz con acetato italiano hecho a mano, ofreciendo una estética atemporal que no sacrifica la comodidad. Ligeras, resistentes y con una claridad visual excepcional.
+                    </p>
+</div>
+<!-- Features -->
+<div class="grid grid-cols-2 gap-3 mb-8">
+<div class="flex items-center gap-2 p-3 rounded-lg bg-gray-50 dark:bg-gray-800/50 border border-gray-100 dark:border-gray-800">
+<span class="material-icons text-primary text-xl">wb_sunny</span>
+<span class="text-sm font-medium">Protección UV400</span>
+</div>
+<div class="flex items-center gap-2 p-3 rounded-lg bg-gray-50 dark:bg-gray-800/50 border border-gray-100 dark:border-gray-800">
+<span class="material-icons text-primary text-xl">blur_on</span>
+<span class="text-sm font-medium">Lentes Polarizadas</span>
+</div>
+<div class="flex items-center gap-2 p-3 rounded-lg bg-gray-50 dark:bg-gray-800/50 border border-gray-100 dark:border-gray-800">
+<span class="material-icons text-primary text-xl">feather</span>
+<span class="text-sm font-medium">Montura Ligera</span>
+</div>
+<div class="flex items-center gap-2 p-3 rounded-lg bg-gray-50 dark:bg-gray-800/50 border border-gray-100 dark:border-gray-800">
+<span class="material-icons text-primary text-xl">handyman</span>
+<span class="text-sm font-medium">Hecho a Mano</span>
+</div>
+</div>
+<!-- Color Selection -->
+<div class="mb-8">
+<h3 class="text-sm font-semibold mb-3">Color: <span class="text-gray-500 font-normal ml-1">Black</span></h3>
+<div class="flex space-x-3">
+<button aria-label="Black" class="w-8 h-8 rounded-full bg-black ring-2 ring-offset-2 ring-primary ring-offset-background-light dark:ring-offset-background-dark focus:outline-none"></button>
+<button aria-label="Olive" class="w-8 h-8 rounded-full bg-[#5f6b2f] ring-1 ring-offset-2 ring-transparent hover:ring-gray-300 ring-offset-background-light dark:ring-offset-background-dark focus:outline-none"></button>
+<button aria-label="Tortoise" class="w-8 h-8 rounded-full bg-[#5C4033] bg-[url('https://www.transparenttextures.com/patterns/wood-pattern.png')] ring-1 ring-offset-2 ring-transparent hover:ring-gray-300 ring-offset-background-light dark:ring-offset-background-dark focus:outline-none"></button>
+</div>
+</div>
+<!-- Dimensions -->
+<div class="mb-8">
+<h3 class="text-sm font-semibold mb-3">Dimensiones</h3>
+<div class="flex items-center justify-between text-xs text-gray-500 dark:text-gray-400 bg-gray-50 dark:bg-gray-800/30 p-4 rounded-lg">
+<div class="text-center">
+<span class="block text-lg font-bold text-dark-text dark:text-light-text mb-1">140mm</span>
+<span>Ancho Frontal</span>
+</div>
+<div class="h-8 w-px bg-gray-300 dark:bg-gray-700"></div>
+<div class="text-center">
+<span class="block text-lg font-bold text-dark-text dark:text-light-text mb-1">50mm</span>
+<span>Lente</span>
+</div>
+<div class="h-8 w-px bg-gray-300 dark:bg-gray-700"></div>
+<div class="text-center">
+<span class="block text-lg font-bold text-dark-text dark:text-light-text mb-1">20mm</span>
+<span>Puente</span>
+</div>
+</div>
+</div>
+<!-- Actions -->
+<div class="flex flex-col gap-4">
+<button class="w-full bg-primary text-black font-bold py-4 px-6 rounded-lg hover:bg-opacity-90 transition-all shadow-[0_4px_14px_0_rgba(146,236,19,0.39)] flex items-center justify-center gap-2 group">
+<span class="material-icons group-hover:scale-110 transition-transform">whatsapp</span>
+                        Consultar por WhatsApp
+                    </button>
+<button class="w-full bg-transparent border-2 border-dark-text dark:border-light-text text-dark-text dark:text-light-text font-bold py-3.5 px-6 rounded-lg hover:bg-dark-text hover:text-white dark:hover:bg-light-text dark:hover:text-black transition-all flex items-center justify-center gap-2">
+<span class="material-icons text-xl">shopping_cart</span>
+                        Añadir al Carrito
+                    </button>
+</div>
+<!-- Shipping Info -->
+<div class="mt-6 flex items-center justify-center text-xs text-gray-500 gap-6">
+<span class="flex items-center gap-1"><span class="material-icons text-sm">local_shipping</span> Envío gratis &gt; 100€</span>
+<span class="flex items-center gap-1"><span class="material-icons text-sm">verified</span> Garantía 2 años</span>
+</div>
+</div>
+</div>
+<!-- Related Products Section -->
+<section class="mt-24 pb-12 border-t border-gray-200 dark:border-gray-800 pt-16">
+<div class="flex justify-between items-end mb-8">
+<div>
+<h2 class="text-2xl font-bold mb-2">También te puede gustar</h2>
+<p class="text-gray-500 dark:text-gray-400">Completa tu colección con estos modelos</p>
+</div>
+<a class="hidden sm:inline-flex items-center text-sm font-bold border-b-2 border-primary pb-1 hover:text-primary transition-colors" href="#">
+                    Ver todo el catálogo <span class="material-icons text-sm ml-1">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-6 gap-y-10">
+<!-- Product Card 1 -->
+<div class="group cursor-pointer">
+<div class="relative aspect-[4/5] bg-gray-100 dark:bg-gray-800 rounded-lg overflow-hidden mb-4">
+<img alt="Luna Tortoise sunglasses" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Studio shot of tortoise shell sunglasses" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCEVY0n-wqqLQ60p-tI48935slrItt5TDNz0CkwPoy3lOTi-qjedsrK9-HlhI_wcLkxPE5gB62_-DBr4m-PU8tzpDzLvjVDrHL8uFF5socwFMpZX5O7Md3LfQDIwciAs7HgaBEtOu8B6iGg0z0XsMIZEoWIuSmtkrvq13C_IIn0qlJpNYBk81JB-5lbIBgCpYNXV0-R2yo-snKgKki_yMq8Fv6Fh0PWWG1DO10Hho-AfzHeFw7S3RTKJCiPygLrIJmyW8k4Z8JzD-Y"/>
+<button class="absolute top-3 right-3 p-2 bg-white/80 dark:bg-black/50 rounded-full hover:bg-primary hover:text-black transition-colors backdrop-blur-sm opacity-0 group-hover:opacity-100">
+<span class="material-icons text-base">favorite_border</span>
+</button>
+</div>
+<h3 class="text-lg font-bold mb-1">Luna Tortoise</h3>
+<p class="text-sm text-gray-500 mb-2">Gafas de Sol Classic</p>
+<p class="font-medium">110,00 €</p>
+</div>
+<!-- Product Card 2 -->
+<div class="group cursor-pointer">
+<div class="relative aspect-[4/5] bg-gray-100 dark:bg-gray-800 rounded-lg overflow-hidden mb-4">
+<img alt="Nova Crystal sunglasses" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Close up of clear crystal frame sunglasses" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBC26MeIWDLlr3JjmhIhUybxZfy716u3lAaLu5teI5K1SXuWGM0mmAF1Wsmka4-Axi2YtA8YKwTWV8yM3bq6wXi8Ki8aqWMi9J7mug7HNZdsGXTHOIB1EUIP_ZaYR376m7X3rF79wFtFmg6PaSDQ4Zm0xUcebejwl8ccoYh6M0a82I0zlqCf7U-FAw2ksGzXm346P7yRUPNFcPjUdW9lOdP5Bueh-TBEpteOzbRWI65zed3Qrw2gHKFzO0jc2xP31q9oCTdp_uRhxg"/>
+<button class="absolute top-3 right-3 p-2 bg-white/80 dark:bg-black/50 rounded-full hover:bg-primary hover:text-black transition-colors backdrop-blur-sm opacity-0 group-hover:opacity-100">
+<span class="material-icons text-base">favorite_border</span>
+</button>
+</div>
+<h3 class="text-lg font-bold mb-1">Nova Crystal</h3>
+<p class="text-sm text-gray-500 mb-2">Gafas de Sol Modern</p>
+<p class="font-medium">135,00 €</p>
+</div>
+<!-- Product Card 3 -->
+<div class="group cursor-pointer">
+<div class="relative aspect-[4/5] bg-gray-100 dark:bg-gray-800 rounded-lg overflow-hidden mb-4">
+<img alt="Atlas Metal sunglasses" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Metal frame aviator style sunglasses on table" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD2Q_OJwp-qfJTVPrhGCzQm-4PH19XSSY5jwbnZ_W4pWf3MI-tNqOcyGvVlk1wIBF2UhDUrSBe__9uBzQzxlmTedNb9O_NYKfzwjC0OG4BrPxGa_mF2NNAa32V0UnNKuW1-cL1i6LdJCd5MyPD9mXTIgGAC3LuIpp4r1j-FUloCdd1nx5QyZQD05FooUkskzf71o_l5Ww1Xyris5uhYGeZWxm1bEdqf_B0fJ7wAyhr7x5Go8h_aRet69oKsCN2kg-PKCJrte4U5J7A"/>
+<button class="absolute top-3 right-3 p-2 bg-white/80 dark:bg-black/50 rounded-full hover:bg-primary hover:text-black transition-colors backdrop-blur-sm opacity-0 group-hover:opacity-100">
+<span class="material-icons text-base">favorite_border</span>
+</button>
+</div>
+<h3 class="text-lg font-bold mb-1">Atlas Metal</h3>
+<p class="text-sm text-gray-500 mb-2">Aviador Contemporáneo</p>
+<p class="font-medium">145,00 €</p>
+</div>
+<!-- Product Card 4 -->
+<div class="group cursor-pointer">
+<div class="relative aspect-[4/5] bg-gray-100 dark:bg-gray-800 rounded-lg overflow-hidden mb-4">
+<img alt="Zephyr Olive sunglasses" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Olive green sunglasses placed on a stone surface" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDI1G9VD5LuJWHDfYTK1v1qGe9FcqynuE0D-Kx1SHVpgqD7kwlYreuWBmXGpuDoIgac98qxMg3O_olvuKtri_XHG44ursaNNzdRa7xnAm7DyDNQLrRCq5LgrKvKDqfQv8pztEDNfH-5ESrmyS0OZWVlJ9f3-ZwPiePzJJTNGPTCL7QC1bOvkQCosoFJjeSuwIY2TTTq3uhkVmCMZQemabhm5dmL7D8_qv8VShoCeK-igxLWJZMNXU4gpmfxg4JUuDgiS-rOgp7SuXM"/>
+<button class="absolute top-3 right-3 p-2 bg-white/80 dark:bg-black/50 rounded-full hover:bg-primary hover:text-black transition-colors backdrop-blur-sm opacity-0 group-hover:opacity-100">
+<span class="material-icons text-base">favorite_border</span>
+</button>
+</div>
+<h3 class="text-lg font-bold mb-1">Zephyr Olive</h3>
+<p class="text-sm text-gray-500 mb-2">Edición Limitada</p>
+<p class="font-medium">125,00 €</p>
+</div>
+</div>
+<div class="mt-8 text-center sm:hidden">
+<a class="inline-flex items-center text-sm font-bold border-b-2 border-primary pb-1 hover:text-primary transition-colors" href="#">
+                    Ver todo el catálogo <span class="material-icons text-sm ml-1">arrow_forward</span>
+</a>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-background-dark text-white pt-16 pb-8 border-t border-gray-800">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+<div class="col-span-1 md:col-span-1">
+<h3 class="text-2xl font-bold uppercase mb-4 text-primary">Alo Gafas</h3>
+<p class="text-gray-400 text-sm leading-relaxed mb-6">
+                        Redefiniendo la visión con estilo. Diseños atemporales para aquellos que ven el mundo diferente.
+                    </p>
+<div class="flex space-x-4">
+<a class="text-gray-400 hover:text-primary transition-colors" href="#"><span class="sr-only">Instagram</span>IG</a>
+<a class="text-gray-400 hover:text-primary transition-colors" href="#"><span class="sr-only">Facebook</span>FB</a>
+<a class="text-gray-400 hover:text-primary transition-colors" href="#"><span class="sr-only">Twitter</span>TW</a>
+</div>
+</div>
+<div>
+<h4 class="font-bold mb-4">Explorar</h4>
+<ul class="space-y-2 text-sm text-gray-400">
+<li><a class="hover:text-primary transition-colors" href="#">Novedades</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Gafas de Sol</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Gafas Graduadas</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Accesorios</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold mb-4">Ayuda</h4>
+<ul class="space-y-2 text-sm text-gray-400">
+<li><a class="hover:text-primary transition-colors" href="#">Envíos y Devoluciones</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Guía de Tallas</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Cuidado de Lentes</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Contacto</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold mb-4">Newsletter</h4>
+<p class="text-xs text-gray-400 mb-4">Suscríbete para recibir novedades y ofertas exclusivas.</p>
+<form class="flex flex-col gap-2">
+<input class="bg-white/10 border border-gray-700 text-white placeholder-gray-500 rounded px-4 py-2 text-sm focus:outline-none focus:border-primary transition-colors" placeholder="Tu email" type="email"/>
+<button class="bg-primary text-black font-bold text-sm py-2 px-4 rounded hover:bg-opacity-90 transition-colors" type="button">Suscribirse</button>
+</form>
+</div>
+</div>
+<div class="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center text-xs text-gray-500">
+<p>© 2023 Alo Gafas. Todos los derechos reservados.</p>
+<div class="flex space-x-6 mt-4 md:mt-0">
+<a class="hover:text-white transition-colors" href="#">Privacidad</a>
+<a class="hover:text-white transition-colors" href="#">Términos</a>
+<a class="hover:text-white transition-colors" href="#">Cookies</a>
+</div>
+</div>
+</div>
+</footer>
+</body></html>

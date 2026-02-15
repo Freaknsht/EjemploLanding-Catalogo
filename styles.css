@@ -629,3 +629,37 @@ footer {
         flex: 0 0 260px;
     }
 }
+
+/* Scroll Animation Classes */
+.reveal,
+section,
+.product-card,
+h1,
+h2,
+.hero-content>* {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.reveal.active,
+section.active,
+.product-card.active,
+h1.active,
+h2.active,
+.hero-content>*.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.delay-100 {
+    transition-delay: 0.1s;
+}
+
+.delay-200 {
+    transition-delay: 0.2s;
+}
+
+.delay-300 {
+    transition-delay: 0.3s;
+}

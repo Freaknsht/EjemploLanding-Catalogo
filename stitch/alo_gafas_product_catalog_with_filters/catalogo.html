@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+
+<html lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Alo Gafas | Product Catalog</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<!-- Material Icons -->
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#92ec13",
+                        "background-light": "#f7f8f6",
+                        "background-dark": "#1a2210",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        /* Custom scrollbar for webkit */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        ::-webkit-scrollbar-thumb {
+            background-color: #e5e7eb;
+            border-radius: 20px;
+        }
+        .dark ::-webkit-scrollbar-thumb {
+            background-color: #374151;
+        }
+    </style>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark text-gray-900 dark:text-gray-100 antialiased selection:bg-primary selection:text-black">
+<!-- Header -->
+<header class="sticky top-0 z-50 w-full bg-white/80 dark:bg-[#1a2210]/90 backdrop-blur-md border-b border-gray-100 dark:border-white/10 transition-colors duration-300">
+<div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+<!-- Logo -->
+<a class="text-2xl font-bold tracking-tight text-gray-900 dark:text-white flex items-center gap-2 group" href="#">
+<span class="material-icons-outlined text-3xl group-hover:text-primary transition-colors duration-300">visibility</span>
+                ALO GAFAS
+            </a>
+<!-- Navigation -->
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Home</a>
+<a class="text-sm font-medium text-primary" href="#">Catalog</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Identity</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Contact</a>
+</nav>
+<!-- Actions -->
+<div class="flex items-center gap-4">
+<button class="p-2 hover:bg-gray-100 dark:hover:bg-white/10 rounded-full transition-colors">
+<span class="material-icons-outlined text-xl">search</span>
+</button>
+<button class="p-2 hover:bg-gray-100 dark:hover:bg-white/10 rounded-full transition-colors relative">
+<span class="material-icons-outlined text-xl">shopping_bag</span>
+<span class="absolute top-1 right-1 w-2 h-2 bg-primary rounded-full"></span>
+</button>
+</div>
+</div>
+</header>
+<!-- Main Content -->
+<main class="max-w-7xl mx-auto px-6 py-12">
+<div class="flex flex-col lg:flex-row gap-12">
+<!-- Sidebar Filters -->
+<aside class="w-full lg:w-64 flex-shrink-0 space-y-10">
+<div class="flex items-center justify-between lg:hidden mb-4">
+<h2 class="text-lg font-bold">Filtros</h2>
+<button class="text-sm underline text-gray-500">Cerrar</button>
+</div>
+<!-- Estilo Filter -->
+<div class="space-y-4">
+<h3 class="text-xs font-bold uppercase tracking-wider text-gray-500 dark:text-gray-400">Estilo</h3>
+<div class="space-y-3">
+<label class="flex items-center group cursor-pointer">
+<input checked="" class="w-4 h-4 rounded border-gray-300 text-primary focus:ring-primary focus:ring-opacity-50 transition-colors duration-200" type="checkbox"/>
+<span class="ml-3 text-sm group-hover:text-primary transition-colors">Sol</span>
+</label>
+<label class="flex items-center group cursor-pointer">
+<input class="w-4 h-4 rounded border-gray-300 text-primary focus:ring-primary focus:ring-opacity-50 transition-colors duration-200" type="checkbox"/>
+<span class="ml-3 text-sm group-hover:text-primary transition-colors">Óptico</span>
+</label>
+<label class="flex items-center group cursor-pointer">
+<input class="w-4 h-4 rounded border-gray-300 text-primary focus:ring-primary focus:ring-opacity-50 transition-colors duration-200" type="checkbox"/>
+<span class="ml-3 text-sm group-hover:text-primary transition-colors">Moderno</span>
+</label>
+<label class="flex items-center group cursor-pointer">
+<input class="w-4 h-4 rounded border-gray-300 text-primary focus:ring-primary focus:ring-opacity-50 transition-colors duration-200" type="checkbox"/>
+<span class="ml-3 text-sm group-hover:text-primary transition-colors">Clásico</span>
+</label>
+</div>
+</div>
+<div class="h-px bg-gray-200 dark:bg-white/10"></div>
+<!-- Material Filter -->
+<div class="space-y-4">
+<h3 class="text-xs font-bold uppercase tracking-wider text-gray-500 dark:text-gray-400">Material</h3>
+<div class="space-y-3">
+<label class="flex items-center group cursor-pointer">
+<input checked="" class="w-4 h-4 rounded border-gray-300 text-primary focus:ring-primary focus:ring-opacity-50 transition-colors duration-200" type="checkbox"/>
+<span class="ml-3 text-sm group-hover:text-primary transition-colors">Acetato</span>
+</label>
+<label class="flex items-center group cursor-pointer">
+<input class="w-4 h-4 rounded border-gray-300 text-primary focus:ring-primary focus:ring-opacity-50 transition-colors duration-200" type="checkbox"/>
+<span class="ml-3 text-sm group-hover:text-primary transition-colors">Metal</span>
+</label>
+</div>
+</div>
+<div class="h-px bg-gray-200 dark:bg-white/10"></div>
+<!-- Color Filter -->
+<div class="space-y-4">
+<h3 class="text-xs font-bold uppercase tracking-wider text-gray-500 dark:text-gray-400">Color</h3>
+<div class="flex flex-wrap gap-3">
+<button class="w-6 h-6 rounded-full bg-black border border-gray-200 shadow-sm ring-2 ring-transparent hover:ring-primary transition-all"></button>
+<button class="w-6 h-6 rounded-full bg-[#8B4513] border border-gray-200 shadow-sm ring-2 ring-transparent hover:ring-primary transition-all"></button>
+<button class="w-6 h-6 rounded-full bg-[#D4AF37] border border-gray-200 shadow-sm ring-2 ring-transparent hover:ring-primary transition-all"></button>
+<button class="w-6 h-6 rounded-full bg-gray-200 border border-gray-300 shadow-sm ring-2 ring-transparent hover:ring-primary transition-all"></button>
+</div>
+</div>
+</aside>
+<!-- Product Grid Area -->
+<div class="flex-1">
+<!-- Active Filters & Sorting -->
+<div class="flex flex-col sm:flex-row sm:items-center justify-between mb-8 gap-4">
+<div class="flex flex-wrap items-center gap-2">
+<span class="text-sm text-gray-500 mr-2">Activos:</span>
+<div class="inline-flex items-center gap-1 px-3 py-1 bg-primary/20 text-primary-dark rounded-full text-xs font-medium border border-primary/20 hover:bg-primary/30 transition-colors cursor-pointer group">
+                            Estilo: Sol
+                            <span class="material-icons-outlined text-sm opacity-50 group-hover:opacity-100">close</span>
+</div>
+<div class="inline-flex items-center gap-1 px-3 py-1 bg-primary/20 text-primary-dark rounded-full text-xs font-medium border border-primary/20 hover:bg-primary/30 transition-colors cursor-pointer group">
+                            Material: Acetato
+                            <span class="material-icons-outlined text-sm opacity-50 group-hover:opacity-100">close</span>
+</div>
+<button class="text-xs text-gray-400 hover:text-primary transition-colors underline ml-2">Limpiar todo</button>
+</div>
+<div class="flex items-center gap-2">
+<span class="text-sm text-gray-500">Ordenar por:</span>
+<select class="text-sm bg-transparent border-none focus:ring-0 text-gray-900 dark:text-white font-medium cursor-pointer py-0 pl-0 pr-8">
+<option>Relevancia</option>
+<option>Precio: Menor a Mayor</option>
+<option>Precio: Mayor a Menor</option>
+<option>Nuevo</option>
+</select>
+</div>
+</div>
+<!-- Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-x-6 gap-y-10">
+<!-- Card 1 -->
+<div class="group flex flex-col cursor-pointer">
+<div class="relative w-full aspect-[4/5] bg-[#F2F2F2] dark:bg-white/5 rounded-lg overflow-hidden mb-4">
+<img alt="Gafas de sol negras Aura Black" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500" data-alt="Black sleek sunglasses front view on plain background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDg1Be7OYcfUDosaOiDYWtbB4Rt1xiJCRy5E_pPM8vVqry4vALqs0qIOKtzgbD1mGaL8ODIWGgnh1TaXZdRqnO1er_MburVNTUnb82ua5qygL38C3zhbO73ZHAhEc9z2ZoaphbrrQTB9c8jxdwdZNRckaUcYEgL6QQ1TMplyJZj2P25WF45cDQfsMWy9SwJJa0vou0pr1Ed96B4iEew2WIa2nllHMeU45adweP7bBFS405HqaJcZrHxQSsCL7VJP1Ep9jfD1PASq4U"/>
+<!-- Overlay Button -->
+<div class="absolute inset-0 bg-black/5 dark:bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+<button class="bg-white dark:bg-background-dark text-black dark:text-white px-6 py-2 rounded-full text-sm font-semibold shadow-lg transform translate-y-4 group-hover:translate-y-0 transition-all duration-300 hover:bg-primary hover:text-black border border-transparent hover:border-black/5">
+                                    Ver Detalle
+                                </button>
+</div>
+<!-- Tag -->
+<div class="absolute top-3 left-3">
+<span class="bg-white/90 dark:bg-black/60 backdrop-blur text-[10px] uppercase tracking-wide font-bold px-2 py-1 rounded-sm">Nuevo</span>
+</div>
+</div>
+<div class="flex flex-col gap-1">
+<div class="flex justify-between items-start">
+<h3 class="text-lg font-bold group-hover:text-primary transition-colors">Aura Black</h3>
+<span class="text-sm font-medium">$120.00</span>
+</div>
+<p class="text-sm text-gray-500 dark:text-gray-400">Sol · Acetato Premium</p>
+<div class="flex gap-1 mt-1">
+<div class="w-3 h-3 rounded-full bg-black border border-gray-200"></div>
+<div class="w-3 h-3 rounded-full bg-gray-400 border border-gray-200"></div>
+</div>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="group flex flex-col cursor-pointer">
+<div class="relative w-full aspect-[4/5] bg-[#F2F2F2] dark:bg-white/5 rounded-lg overflow-hidden mb-4">
+<img alt="Gafas de sol carey Havana Classic" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500" data-alt="Tortoise shell sunglasses on minimal grey background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD2oZaBg3agzKAmHvxGw5daoajmgNIBTljutEpeBz04hFrcIR2Mn6hOhdeexLpxbxuTF0RQJnQlWsEBdfq2X5OiMn0DsDbx_GYts495Eluz4ekjttf5tK9y2ewvN6b7-Ztke4tvl6TmOXXUKIOawxBUuddkx08stmmxUFz5X1abva2SBWxehVyFwLEIInDwg7l9oEZcOFEj-05oJoM61KFBA_s9pelON9IvfsD7yVqxbiK9jLqT5IBQITn_9r89GvdF-YpBpuQy6ds"/>
+<div class="absolute inset-0 bg-black/5 dark:bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+<button class="bg-white dark:bg-background-dark text-black dark:text-white px-6 py-2 rounded-full text-sm font-semibold shadow-lg transform translate-y-4 group-hover:translate-y-0 transition-all duration-300 hover:bg-primary hover:text-black border border-transparent hover:border-black/5">
+                                    Ver Detalle
+                                </button>
+</div>
+</div>
+<div class="flex flex-col gap-1">
+<div class="flex justify-between items-start">
+<h3 class="text-lg font-bold group-hover:text-primary transition-colors">Havana Classic</h3>
+<span class="text-sm font-medium">$145.00</span>
+</div>
+<p class="text-sm text-gray-500 dark:text-gray-400">Sol · Acetato Italiano</p>
+<div class="flex gap-1 mt-1">
+<div class="w-3 h-3 rounded-full bg-[#5D4037] border border-gray-200"></div>
+</div>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="group flex flex-col cursor-pointer">
+<div class="relative w-full aspect-[4/5] bg-[#F2F2F2] dark:bg-white/5 rounded-lg overflow-hidden mb-4">
+<img alt="Gafas metálicas Neo Metal" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500" data-alt="Metallic thin frame glasses isolated studio shot" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDCnnFjici7BaCFKWpuw_SoFb_vqRhWn76g1qHeSaKqZNO4LFxxsYA3f0UPljeF3sCfwOH5PD1QqXVEoLfmYH5DnH87Ese2j__Nc_9evTep6Vejc84UmvpJi3ykEtRxRW3JtGnu741FU7Q8y7d8C1nNcW-Be2DAeVYSfhrj85hCCXIrAycdkX0-8Aq5aY_tmj-C0fJ9qCSSMNupSkpCR98XcRsrLxq-5pSKVGCJf6fT-HIkQ451auwjMxgMMb1DrYZmlFM4oPu0ado"/>
+<div class="absolute inset-0 bg-black/5 dark:bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+<button class="bg-white dark:bg-background-dark text-black dark:text-white px-6 py-2 rounded-full text-sm font-semibold shadow-lg transform translate-y-4 group-hover:translate-y-0 transition-all duration-300 hover:bg-primary hover:text-black border border-transparent hover:border-black/5">
+                                    Ver Detalle
+                                </button>
+</div>
+</div>
+<div class="flex flex-col gap-1">
+<div class="flex justify-between items-start">
+<h3 class="text-lg font-bold group-hover:text-primary transition-colors">Neo Metal</h3>
+<span class="text-sm font-medium">$135.00</span>
+</div>
+<p class="text-sm text-gray-500 dark:text-gray-400">Sol · Titanio Ligero</p>
+<div class="flex gap-1 mt-1">
+<div class="w-3 h-3 rounded-full bg-[#D4D4D4] border border-gray-200"></div>
+<div class="w-3 h-3 rounded-full bg-[#D4AF37] border border-gray-200"></div>
+</div>
+</div>
+</div>
+<!-- Card 4 -->
+<div class="group flex flex-col cursor-pointer">
+<div class="relative w-full aspect-[4/5] bg-[#F2F2F2] dark:bg-white/5 rounded-lg overflow-hidden mb-4">
+<img alt="Gafas rojas Retro Pop" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500" data-alt="Modern red sunglasses fashion shot" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAN6kuJ5XlygZg8QK5VS0iAqIkMD4Bx0gv9HN0f-SJFmcHZ-AYJRQimjrIrbJO4rWSd3mMy6mHSjdrH6xZNgfrjHR7mWQagxivswxFH07CcNFS2xRqgvE6AerT0YQSdbFMOE5T2gZchGLYbdrmpETD3UXJRYJ2p_4NxCtR7F0D2B1by365tBOWn4VMFgGI9SufgvkLF8xI3UxEJutK0LIzD28ayrDJ3dVU-u8Pi7U9LITjza1mLsl_HTCI7eVe1yE7qP3rpCJAmRbk"/>
+<div class="absolute inset-0 bg-black/5 dark:bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+<button class="bg-white dark:bg-background-dark text-black dark:text-white px-6 py-2 rounded-full text-sm font-semibold shadow-lg transform translate-y-4 group-hover:translate-y-0 transition-all duration-300 hover:bg-primary hover:text-black border border-transparent hover:border-black/5">
+                                    Ver Detalle
+                                </button>
+</div>
+<!-- Tag -->
+<div class="absolute top-3 left-3">
+<span class="bg-primary text-black text-[10px] uppercase tracking-wide font-bold px-2 py-1 rounded-sm">Bestseller</span>
+</div>
+</div>
+<div class="flex flex-col gap-1">
+<div class="flex justify-between items-start">
+<h3 class="text-lg font-bold group-hover:text-primary transition-colors">Retro Pop</h3>
+<span class="text-sm font-medium">$110.00</span>
+</div>
+<p class="text-sm text-gray-500 dark:text-gray-400">Sol · Acetato Reciclado</p>
+<div class="flex gap-1 mt-1">
+<div class="w-3 h-3 rounded-full bg-[#8B0000] border border-gray-200"></div>
+</div>
+</div>
+</div>
+<!-- Card 5 -->
+<div class="group flex flex-col cursor-pointer">
+<div class="relative w-full aspect-[4/5] bg-[#F2F2F2] dark:bg-white/5 rounded-lg overflow-hidden mb-4">
+<img alt="Gafas transparentes Crystal Clear" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500" data-alt="Transparent clear frame glasses on white surface" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBDzB-Z7YtTXBbxTt3CgF0t_S8ZZ_CL_gB7SrQBSIDQWIXGYeMgxiit53EuCMC6e0BClYWHHMq3OLDi49l7abPw8MVPIPRslAfv4zZcJFj2JQ0E_pFs5MbzMF0LjDzL4yOo9YKOzAQvjGvs1E-5jsPovl2ULH86JwFOY0Nem6Khs45yAL5B4FVQiqHYD_3uwTj15SgqV7QSKYqh6Phz_l5-2Hjx6fwERfXOWxlIJLZqkcy-LNcn6cZecgAuqcSHOU2NrokAGfM-I6Q"/>
+<div class="absolute inset-0 bg-black/5 dark:bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+<button class="bg-white dark:bg-background-dark text-black dark:text-white px-6 py-2 rounded-full text-sm font-semibold shadow-lg transform translate-y-4 group-hover:translate-y-0 transition-all duration-300 hover:bg-primary hover:text-black border border-transparent hover:border-black/5">
+                                    Ver Detalle
+                                </button>
+</div>
+</div>
+<div class="flex flex-col gap-1">
+<div class="flex justify-between items-start">
+<h3 class="text-lg font-bold group-hover:text-primary transition-colors">Crystal Clear</h3>
+<span class="text-sm font-medium">$99.00</span>
+</div>
+<p class="text-sm text-gray-500 dark:text-gray-400">Óptico · Acetato</p>
+<div class="flex gap-1 mt-1">
+<div class="w-3 h-3 rounded-full bg-[#E5E7EB] border border-gray-200"></div>
+</div>
+</div>
+</div>
+<!-- Card 6 -->
+<div class="group flex flex-col cursor-pointer">
+<div class="relative w-full aspect-[4/5] bg-[#F2F2F2] dark:bg-white/5 rounded-lg overflow-hidden mb-4">
+<img alt="Gafas aviador Pilot One" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500" data-alt="Classic aviator style glasses studio photography" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCAC_E57f_qFypUPjCDbMyJLTV4RXSPgQ6rpSxobmuvfgmPbCUxtGk-aP9Oe7ThQZ7YPWbpuqq56_eQp0IC9wVxqIA9Z-ccECIGPPxJpJ7yvkjxxMCe2sLo27U5bf5fdXEkk6pYxSd-QcBmbsFfkjki4ehHTf8zbi5NJhGz95mGmfbFs7KHzeZmUjnpDaRNvOw-YdQwtvPqmcSFo6i4lOvi-YWlPRwkbX7OqPC80_jUcVVKxLcrZWMlAdTNpoWLdLL7ytbPtpVlm_U"/>
+<div class="absolute inset-0 bg-black/5 dark:bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+<button class="bg-white dark:bg-background-dark text-black dark:text-white px-6 py-2 rounded-full text-sm font-semibold shadow-lg transform translate-y-4 group-hover:translate-y-0 transition-all duration-300 hover:bg-primary hover:text-black border border-transparent hover:border-black/5">
+                                    Ver Detalle
+                                </button>
+</div>
+</div>
+<div class="flex flex-col gap-1">
+<div class="flex justify-between items-start">
+<h3 class="text-lg font-bold group-hover:text-primary transition-colors">Pilot One</h3>
+<span class="text-sm font-medium">$150.00</span>
+</div>
+<p class="text-sm text-gray-500 dark:text-gray-400">Sol · Metal Doble Puente</p>
+<div class="flex gap-1 mt-1">
+<div class="w-3 h-3 rounded-full bg-[#D4AF37] border border-gray-200"></div>
+<div class="w-3 h-3 rounded-full bg-black border border-gray-200"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Load More -->
+<div class="mt-16 flex justify-center">
+<button class="px-12 py-3 bg-white dark:bg-white/5 border border-gray-200 dark:border-white/10 rounded-full text-sm font-semibold tracking-wide hover:bg-primary hover:border-primary hover:text-black transition-all duration-300 shadow-sm">
+                        CARGAR MÁS
+                    </button>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-black text-white py-16 mt-12 border-t border-white/10">
+<div class="max-w-7xl mx-auto px-6">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+<!-- Brand -->
+<div class="col-span-1 md:col-span-1">
+<a class="text-2xl font-bold tracking-tight text-white mb-6 block" href="#">
+                        ALO GAFAS
+                    </a>
+<p class="text-gray-400 text-sm leading-relaxed mb-6">
+                        Diseñadas para ver y ser visto. Enfoque moderno, calidad artesanal y estilo atemporal.
+                    </p>
+<div class="flex gap-4">
+<a class="text-gray-400 hover:text-primary transition-colors" href="#"><span class="material-icons-outlined text-xl">facebook</span></a>
+<a class="text-gray-400 hover:text-primary transition-colors" href="#"><span class="material-icons-outlined text-xl">photo_camera</span></a>
+<a class="text-gray-400 hover:text-primary transition-colors" href="#"><span class="material-icons-outlined text-xl">music_note</span></a>
+</div>
+</div>
+<!-- Links 1 -->
+<div>
+<h4 class="text-sm font-bold uppercase tracking-wider mb-6 text-primary">Explorar</h4>
+<ul class="space-y-4 text-sm text-gray-400">
+<li><a class="hover:text-white transition-colors" href="#">Nuestra Historia</a></li>
+<li><a class="hover:text-white transition-colors" href="#">Catálogo Completo</a></li>
+<li><a class="hover:text-white transition-colors" href="#">Colección Solar</a></li>
+<li><a class="hover:text-white transition-colors" href="#">Colección Óptica</a></li>
+</ul>
+</div>
+<!-- Links 2 -->
+<div>
+<h4 class="text-sm font-bold uppercase tracking-wider mb-6 text-primary">Ayuda</h4>
+<ul class="space-y-4 text-sm text-gray-400">
+<li><a class="hover:text-white transition-colors" href="#">Envíos y Devoluciones</a></li>
+<li><a class="hover:text-white transition-colors" href="#">Guía de Tallas</a></li>
+<li><a class="hover:text-white transition-colors" href="#">Preguntas Frecuentes</a></li>
+<li><a class="hover:text-white transition-colors" href="#">Contacto</a></li>
+</ul>
+</div>
+<!-- Newsletter -->
+<div>
+<h4 class="text-sm font-bold uppercase tracking-wider mb-6 text-primary">Newsletter</h4>
+<p class="text-xs text-gray-400 mb-4">Suscríbete para recibir novedades exclusivas.</p>
+<form class="flex flex-col gap-2">
+<input class="bg-white/10 border-none text-white placeholder-gray-500 text-sm rounded px-4 py-3 focus:ring-1 focus:ring-primary w-full" placeholder="Tu email" type="email"/>
+<button class="bg-white text-black text-sm font-bold rounded px-4 py-3 hover:bg-primary transition-colors w-full" type="submit">
+                            Suscribirse
+                        </button>
+</form>
+</div>
+</div>
+<div class="pt-8 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-gray-500">
+<p>© 2023 Alo Gafas. Todos los derechos reservados.</p>
+<div class="flex gap-6">
+<a class="hover:text-white transition-colors" href="#">Privacidad</a>
+<a class="hover:text-white transition-colors" href="#">Términos</a>
+</div>
+</div>
+</div>
+</footer>
+</body></html>
